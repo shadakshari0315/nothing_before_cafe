@@ -101,7 +101,7 @@ function Home() {
             <img
               src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=1000"
               alt="Delicious chocolate ice cream"
-              className="h-[350px] w-full rounded-[35px] object-cover shadow-2xl md:h-[460px]"
+              className="h-87.5 w-full rounded-[35px] object-cover shadow-2xl md:h-115"
             />
           </div>
 
@@ -182,7 +182,7 @@ function Home() {
       
 {/* SPECIAL BANNER */}
 
-<section className="relative flex min-h-[430px] w-full items-center justify-center overflow-hidden bg-gradient-to-br from-[#542b23] via-[#7b4032] to-[#542b23] px-6 py-20 text-center">
+<section className="relative flex min-h-107.5 w-full items-center justify-center overflow-hidden bg-linear-to-br from-[#542b23] via-[#7b4032] to-[#542b23] px-6 py-20 text-center">
 
   {/* Decorative circles */}
 
@@ -242,7 +242,7 @@ function Home() {
     
 {/* FOOTER */}
 
-<footer className="bg-gradient-to-br from-[#38211c] to-[#512d25] px-6 pt-16 text-white md:px-12 lg:px-20">
+<footer className="bg-linear-to-br from-[#38211c] to-[#512d25] px-6 pt-16 text-white md:px-12 lg:px-20">
 
   <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 pb-14 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16">
 

@@ -156,7 +156,7 @@ function OrderSuccess() {
                   Customer Name
                 </p>
 
-                <p className="mt-2 break-words font-bold text-[#542e26]">
+                <p className="mt-2 wrap-break-word font-bold text-[#542e26]">
                   {customer.name || "Not provided"}
                 </p>
 
@@ -201,7 +201,7 @@ function OrderSuccess() {
 
                 </div>
 
-                <p className="mt-3 break-words font-bold text-[#542e26]">
+                <p className="mt-3 wrap-break-word font-bold text-[#542e26]">
                   {address.address || "Not provided"}
                 </p>
 
@@ -269,7 +269,7 @@ function OrderSuccess() {
                   {/* PRODUCT INFO */}
                   <div className="min-w-0 flex-1">
 
-                    <h3 className="break-words text-lg font-extrabold text-[#542e26]">
+                    <h3 className="wrap-break-word text-lg font-extrabold text-[#542e26]">
                       {item.title}
                     </h3>
 

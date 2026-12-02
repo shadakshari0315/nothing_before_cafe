@@ -114,7 +114,7 @@ function ViewMore() {
 
             <div className="px-5 py-12 md:px-12 lg:px-20">
 
-                <div className="relative mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 rounded-[35px] bg-[#f9e8df] p-6 shadow-xl md:grid-cols-2 md:p-12 lg:p-16">
+                <div className="relative mx-auto grid min-h-162.5 max-w-7xl items-center gap-12 rounded-[35px] bg-[#f9e8df] p-6 shadow-xl md:grid-cols-2 md:p-12 lg:p-16">
 
                     {/* CLOSE BUTTON */}
 
@@ -136,7 +136,7 @@ function ViewMore() {
                                 e.currentTarget.src =
                                     "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=900";
                             }}
-                            className="h-[400px] w-full object-cover transition duration-500 hover:scale-105 md:h-[550px]"
+                            className="h-100 w-full object-cover transition duration-500 hover:scale-105 md:h-137.5"
                         />
 
                     </div>

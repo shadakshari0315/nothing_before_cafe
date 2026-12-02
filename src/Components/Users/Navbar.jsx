@@ -1,5 +1,10 @@
-import React, { useEffect, useState } from "react";
-import { NavLink, useNavigate, useLocation } from "react-router-dom";
+
+import React, { useEffect, useState, useRef } from "react";
+import {
+  NavLink,
+  useNavigate,
+  useLocation
+} from "react-router-dom";
 
 function Navbar() {
 
@@ -14,7 +19,38 @@ function Navbar() {
     JSON.parse(localStorage.getItem("currentUser") || "null")
   );
 
+  // HIDDEN ADMIN LOGIN CLICK COUNTER
+
+  const clickCount = useRef(0);
+  const lastClickTime = useRef(0);
+
+  function handleLogoClick() {
+
+    const currentTime = Date.now();
+
+    // Reset counter if clicks are too slow
+
+    if (currentTime - lastClickTime.current > 1500) {
+      clickCount.current = 0;
+    }
+
+    clickCount.current++;
+    lastClickTime.current = currentTime;
+
+    // Open admin login after 5 clicks
+
+    if (clickCount.current === 5) {
+
+      clickCount.current = 0;
+
+      navigate("/admin/login");
+
+    }
+
+  }
+
   // UPDATE NAVBAR AFTER LOGIN / LOGOUT
+
   useEffect(() => {
 
     setIsLoggedIn(
@@ -28,6 +64,7 @@ function Navbar() {
   }, [location.pathname]);
 
   // LOGOUT FUNCTION
+
   function handleLogout() {
 
     localStorage.removeItem("isLoggedIn");
@@ -41,6 +78,7 @@ function Navbar() {
   }
 
   // NAVIGATION LINK STYLE
+
   const navStyle = ({ isActive }) =>
     isActive
       ? "font-bold text-[#a34e40]"
@@ -50,9 +88,13 @@ function Navbar() {
 
     <nav className="sticky top-0 z-50 flex flex-wrap items-center justify-between gap-4 bg-white px-6 py-4 shadow-md md:px-12">
 
-      {/* LOGO */}
+      {/* LOGO - CLICK 5 TIMES FOR ADMIN LOGIN */}
 
-      <NavLink to="/" className="flex items-center gap-2">
+      <div
+        onClick={handleLogoClick}
+        className="flex cursor-pointer items-center gap-2 select-none"
+        title="NBC"
+      >
 
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#6b352b] text-2xl text-white">
           🍦
@@ -70,8 +112,7 @@ function Navbar() {
 
         </div>
 
-      </NavLink>
-
+      </div>
 
       {/* NAVIGATION LINKS */}
 
@@ -85,9 +126,9 @@ function Navbar() {
           Flavours
         </NavLink>
 
-        <NavLink to="/about" className={navStyle}>
+        {/* <NavLink to="/about" className={navStyle}>
           About Us
-        </NavLink>
+        </NavLink> */}
 
         {isLoggedIn && (
 
@@ -98,7 +139,6 @@ function Navbar() {
         )}
 
       </div>
-
 
       {/* LOGIN / LOGOUT AND SHOP */}
 

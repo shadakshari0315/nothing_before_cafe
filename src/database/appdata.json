@@ -1,306 +1,307 @@
 {
-    "ice-cream":
-[
-  {
-    "id": "1",
-    "name": "Vanilla Ice Cream",
-    "category": "Classic",
-    "flavour": "Vanilla",
-    "price": 80,
-    "rating": 4.5,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7bo7ID--pP3RfFB5uHxWxuTeAEhaJuN90vmmXe-HgQ&s=10",
-    "description": "Classic creamy vanilla ice cream."
-  },
-  {
-    "id": "2",
-    "name": "Chocolate Ice Cream",
-    "category": "Classic",
-    "flavour": "Chocolate",
-    "price": 100,
-    "rating": 4.8,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiZasS3mtSDJXBVkQ5-caN3JaB7hF2ARayQvopChQ77g&s=10",
-    "description": "Rich and delicious chocolate ice cream."
-  },
-  {
-    "id": "3",
-    "name": "Strawberry Ice Cream",
-    "category": "Fruit",
-    "flavour": "Strawberry",
-    "price": 90,
-    "rating": 4.4,
-    "image": "https://www.recipetineats.com/uploads/2018/07/Strawberry-Ice-Cream-No-Churn_3b.jpg",
-    "description": "Sweet strawberry flavoured ice cream."
-  },
-  {
-    "id": "4",
-    "name": "Mango Ice Cream",
-    "category": "Fruit",
-    "flavour": "Mango",
-    "price": 110,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYRErEyzJWr5bd3_DBhXMGOCUZgHecgm71bD0JP6LUuA&s=10",
-    "description": "Fresh and creamy mango ice cream."
-  },
-  {
-    "id": "5",
-    "name": "Butterscotch Ice Cream",
-    "category": "Classic",
-    "flavour": "Butterscotch",
-    "price": 100,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa9y9SrmrVfcCX6BIzEHbyh-ObTwKG2QRUj6tgnuRmtg&s=10",
-    "description": "Crunchy butterscotch flavoured ice cream."
-  },
-  {
-    "id": "6",
-    "name": "Black Currant Ice Cream",
-    "category": "Fruit",
-    "flavour": "Black Currant",
-    "price": 120,
-    "rating": 4.5,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8hB4C2vIqNTEqUBFSf-VLKPq1jqkeb0xRw5yg5kVo1lrX-njvEKGmv-M&s=10",
-    "description": "Tangy and sweet black currant ice cream."
-  },
-  {
-    "id": "7",
-    "name": "Pista Ice Cream",
-    "category": "Nutty",
-    "flavour": "Pistachio",
-    "price": 130,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5T20Z1ITWVSwH_1AumvhILrPFDUftfOQUUswE_bZghI4ltzXPhUKpFc&s=10",
-    "description": "Creamy pistachio ice cream with nuts."
-  },
-  {
-    "id": "8",
-    "name": "Kesar Pista Ice Cream",
-    "category": "Premium",
-    "flavour": "Saffron and Pistachio",
-    "price": 150,
-    "rating": 4.9,
-    "image": "https://www.jcookingodyssey.com/wp-content/uploads/2025/06/eggless-kesar-pista-ice-cream.jpg",
-    "description": "Rich saffron and pistachio ice cream."
-  },
-  {
-    "id": "9",
-    "name": "Cookies and Cream",
-    "category": "Special",
-    "flavour": "Chocolate Cookies",
-    "price": 140,
-    "rating": 4.8,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYDshyMsR9MHfKhWGT4uTxowwJqPVclpjInHAi_kirn4ZBYtE_HgRRg7YQ&s=10",
-    "description": "Vanilla ice cream with crunchy cookie pieces."
-  },
-  {
-    "id": "10",
-    "name": "Oreo Ice Cream",
-    "category": "Special",
-    "flavour": "Oreo",
-    "price": 130,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXHzqt9KoOmy1AgxWRQyAxitZSfHu_UlxaxTiQgtSfo9vFBalSzZuzANw&s=10",
-    "description": "Creamy ice cream loaded with Oreo cookies."
-  },
-  {
-    "id": "11",
-    "name": "Coffee Ice Cream",
-    "category": "Classic",
-    "flavour": "Coffee",
-    "price": 120,
-    "rating": 4.5,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1XA9r-ZbA4Ro9lpLerDv7HnH8C1UP7PeGMJDoQAwdGA&s=10",
-    "description": "Smooth coffee flavoured ice cream."
-  },
-  {
-    "id": "12",
-    "name": "Blueberry Ice Cream",
-    "category": "Fruit",
-    "flavour": "Blueberry",
-    "price": 140,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpLrvNufaFva4n7Ff_htBfGMcjkdCkFxNwFJj5_POfYw&s=10",
-    "description": "Refreshing blueberry ice cream."
-  },
-  {
-    "id": "13",
-    "name": "Pineapple Ice Cream",
-    "category": "Fruit",
-    "flavour": "Pineapple",
-    "price": 100,
-    "rating": 4.3,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShyAuDiwsLyHTljoDK3weRkiM-GNqXqQ80SvoRM92GDw&s=10",
-    "description": "Tropical pineapple flavoured ice cream."
-  },
-  {
-    "id": "14",
-    "name": "Tender Coconut Ice Cream",
-    "category": "Special",
-    "flavour": "Coconut",
-    "price": 130,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKeIbtLo4zntFCPb_56Th6X13fFj8DHFsbqu1ODUatvw&s=10",
-    "description": "Fresh coconut flavoured creamy ice cream."
-  },
-  {
-    "id": "15",
-    "name": "Red Velvet Ice Cream",
-    "category": "Premium",
-    "flavour": "Red Velvet",
-    "price": 160,
-    "rating": 4.8,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2n0ME_iWAtmfY8ynksYlnnoE_tjuRtixNn2ZYDh7bVg&s=10",
-    "description": "Delicious red velvet cake flavoured ice cream."
-  },
-  {
-    "id": "16",
-    "name": "Caramel Ice Cream",
-    "category": "Classic",
-    "flavour": "Caramel",
-    "price": 120,
-    "rating": 4.5,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7v7FkXoFWM7PXjN-V-7XMLW_I6kQZsMmhCJroD2l1g&s=10",
-    "description": "Sweet and buttery caramel ice cream."
-  },
-  {
-    "id": "17",
-    "name": "Mint Chocolate Ice Cream",
-    "category": "Special",
-    "flavour": "Mint Chocolate",
-    "price": 140,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7rpXjmB3j1edGf9TksdRVcFKP3p51gUtNlXQDqWPrw&s=10",
-    "description": "Refreshing mint ice cream with chocolate chips."
-  },
-  {
-    "id": "18",
-    "name": "Kulfi Ice Cream",
-    "category": "Traditional",
-    "flavour": "Malai",
-    "price": 90,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCYO5nF1E3mvp6fVG7FbZVzL8hG_00bZIAu05QqcHinQ&s=10",
-    "description": "Traditional Indian creamy kulfi."
-  },
-  {
-    "id": "19",
-    "name": "Chocolate Brownie Ice Cream",
-    "category": "Premium",
-    "flavour": "Chocolate Brownie",
-    "price": 170,
-    "rating": 4.9,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGhwmNQUjCjle0n0t6PWzTPZBHHFuZcMajXmaUE8jCQ&s=10",
-    "description": "Chocolate ice cream with brownie chunks."
-  },
-  {
-    "id": "20",
-    "name": "Rose Ice Cream",
-    "category": "Special",
-    "flavour": "Rose",
-    "price": 110,
-    "rating": 4.4,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLzL-tzSsLiUdKXWmtz4j6mQVXOMepP2JgIaywfjOlhg&s=10",
-    "description": "Floral and refreshing rose flavoured ice cream."
-  },
-  {
-    "id": "21",
-    "name": "Almond Ice Cream",
-    "category": "Nutty",
-    "flavour": "Almond",
-    "price": 140,
-    "rating": 4.6,
-    "image": "https://irepo.primecp.com/2016/09/300292/Crunchy-Almond-Ice-Cream-Balls_Large600_ID-1880568.jpg?v=1880568",
-    "description": "Creamy almond ice cream with crunchy nuts."
-  },
-  {
-    "id": "22",
-    "name": "Gulkand Ice Cream",
-    "category": "Traditional",
-    "flavour": "Gulkand",
-    "price": 150,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1B-Eiyfdyvs72OrWXcKJCzu1B6R3QN1XN4z_itumDQ&s=10",
-    "description": "Traditional rose petal preserve flavoured ice cream."
-  },
-  {
-    "id": "23",
-    "name": "Choco Chip Ice Cream",
-    "category": "Special",
-    "flavour": "Chocolate Chips",
-    "price": 130,
-    "rating": 4.8,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhVj0zITimrDmRxd7cmiURKXM4wkQTuI_s3uHhnT5ALA&s=10",
-    "description": "Vanilla ice cream with chocolate chips."
-  },
-  {
-    "id": "24",
-    "name": "Litchi Ice Cream",
-    "category": "Fruit",
-    "flavour": "Litchi",
-    "price": 120,
-    "rating": 4.5,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9qF4e81m5roa6LXbVI0qcfHufDf5XO50pHoTk8d_oxA&s=10",
-    "description": "Sweet and juicy litchi flavoured ice cream."
-  },
-  {
-    "id": "25",
-    "name": "Fig and Honey Ice Cream",
-    "category": "Premium",
-    "flavour": "Fig and Honey",
-    "price": 180,
-    "rating": 4.8,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_rGwU6w65MO9Os812uPf9FGzp-cv6Hv_2Oa7NUoUNfw&s=10",
-    "description": "Premium fig ice cream sweetened with honey."
-  },
-  {
-    "id": "26",
-    "name": "Watermelon Ice Cream",
-    "category": "Fruit",
-    "flavour": "Watermelon",
-    "price": 100,
-    "rating": 4.3,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxMzaLWe9CPsOhx8kTBg2GfyClSXlmjNAkWeM_hM02qg&s=10",
-    "description": "Light and refreshing watermelon ice cream."
-  },
-  {
-    "id": "27",
-    "name": "Jackfruit Ice Cream",
-    "category": "Fruit",
-    "flavour": "Jackfruit",
-    "price": 130,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWOTJ8IPXtX-lDJr_kjVBOCdAhrdM7WAf4UJh4zolDWQ&s=10",
-    "description": "Sweet tropical jackfruit flavoured ice cream."
-  },
-  {
-    "id": "28",
-    "name": "Choco Fudge Ice Cream",
-    "category": "Premium",
-    "flavour": "Chocolate Fudge",
-    "price": 160,
-    "rating": 4.9,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRETOzHLvDEnKW_OA1lKFuv31aU_1Y2yY8SZPXL2XtjuA&s=10",
-    "description": "Rich chocolate ice cream with fudge sauce."
-  },
-  {
-    "id": "29",
-    "name": "Anjeer Ice Cream",
-    "category": "Traditional",
-    "flavour": "Fig",
-    "price": 150,
-    "rating": 4.7,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqSX-_w9im_w4HLQqBgHGa1jUq1eYpdC91rPghenBfTg&s=10",
-    "description": "Creamy fig ice cream with dried fig pieces."
-  },
-  {
-    "id": "30",
-    "name": "Rainbow Ice Cream",
-    "category": "Special",
-    "flavour": "Mixed Fruit",
-    "price": 140,
-    "rating": 4.6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe3DdzGtshvzewjnr4b59M5h8_AqwxKZDkZtEgnvavhQ&s=10",
-    "description": "Colourful mixed fruit flavoured ice cream."
-  }
-]
-
+  "ice-cream": [
+    {
+      "name": "Vanilla Ice Cream",
+      "category": "Classic",
+      "price": 100,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7bo7ID--pP3RfFB5uHxWxuTeAEhaJuN90vmmXe-HgQ&s=10",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Chocolate Ice Cream",
+      "category": "Classic",
+      "flavour": "Chocolate",
+      "price": 100,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiZasS3mtSDJXBVkQ5-caN3JaB7hF2ARayQvopChQ77g&s=10",
+      "description": "Rich and delicious chocolate ice cream."
+    },
+    {
+      "name": "Strawberry Ice Cream",
+      "category": "Fruit",
+      "price": 150,
+      "image": "https://www.recipetineats.com/uploads/2018/07/Strawberry-Ice-Cream-No-Churn_3b.jpg",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Mango Ice Cream",
+      "category": "Fruit",
+      "flavour": "Mango",
+      "price": 110,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYRErEyzJWr5bd3_DBhXMGOCUZgHecgm71bD0JP6LUuA&s=10",
+      "description": "Fresh and creamy mango ice cream."
+    },
+    {
+      "id": "5",
+      "name": "Butterscotch Ice Cream",
+      "category": "Classic",
+      "flavour": "Butterscotch",
+      "price": 100,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa9y9SrmrVfcCX6BIzEHbyh-ObTwKG2QRUj6tgnuRmtg&s=10",
+      "description": "Crunchy butterscotch flavoured ice cream."
+    },
+    {
+      "id": "6",
+      "name": "Black Currant Ice Cream",
+      "category": "Fruit",
+      "flavour": "Black Currant",
+      "price": 120,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8hB4C2vIqNTEqUBFSf-VLKPq1jqkeb0xRw5yg5kVo1lrX-njvEKGmv-M&s=10",
+      "description": "Tangy and sweet black currant ice cream."
+    },
+    {
+      "id": "7",
+      "name": "Pista Ice Cream",
+      "category": "Nutty",
+      "flavour": "Pistachio",
+      "price": 130,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5T20Z1ITWVSwH_1AumvhILrPFDUftfOQUUswE_bZghI4ltzXPhUKpFc&s=10",
+      "description": "Creamy pistachio ice cream with nuts."
+    },
+    {
+      "id": "8",
+      "name": "Kesar Pista Ice Cream",
+      "category": "Premium",
+      "flavour": "Saffron and Pistachio",
+      "price": 150,
+      "rating": 4.9,
+      "image": "https://www.jcookingodyssey.com/wp-content/uploads/2025/06/eggless-kesar-pista-ice-cream.jpg",
+      "description": "Rich saffron and pistachio ice cream."
+    },
+    {
+      "id": "9",
+      "name": "Cookies and Cream",
+      "category": "Special",
+      "flavour": "Chocolate Cookies",
+      "price": 140,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYDshyMsR9MHfKhWGT4uTxowwJqPVclpjInHAi_kirn4ZBYtE_HgRRg7YQ&s=10",
+      "description": "Vanilla ice cream with crunchy cookie pieces."
+    },
+    {
+      "id": "10",
+      "name": "Oreo Ice Cream",
+      "category": "Special",
+      "flavour": "Oreo",
+      "price": 130,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXHzqt9KoOmy1AgxWRQyAxitZSfHu_UlxaxTiQgtSfo9vFBalSzZuzANw&s=10",
+      "description": "Creamy ice cream loaded with Oreo cookies."
+    },
+    {
+      "id": "11",
+      "name": "Coffee Ice Cream",
+      "category": "Classic",
+      "flavour": "Coffee",
+      "price": 120,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1XA9r-ZbA4Ro9lpLerDv7HnH8C1UP7PeGMJDoQAwdGA&s=10",
+      "description": "Smooth coffee flavoured ice cream."
+    },
+    {
+      "id": "12",
+      "name": "Blueberry Ice Cream",
+      "category": "Fruit",
+      "flavour": "Blueberry",
+      "price": 140,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpLrvNufaFva4n7Ff_htBfGMcjkdCkFxNwFJj5_POfYw&s=10",
+      "description": "Refreshing blueberry ice cream."
+    },
+    {
+      "id": "13",
+      "name": "Pineapple Ice Cream",
+      "category": "Fruit",
+      "flavour": "Pineapple",
+      "price": 100,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShyAuDiwsLyHTljoDK3weRkiM-GNqXqQ80SvoRM92GDw&s=10",
+      "description": "Tropical pineapple flavoured ice cream."
+    },
+    {
+      "id": "14",
+      "name": "Tender Coconut Ice Cream",
+      "category": "Special",
+      "flavour": "Coconut",
+      "price": 130,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKeIbtLo4zntFCPb_56Th6X13fFj8DHFsbqu1ODUatvw&s=10",
+      "description": "Fresh coconut flavoured creamy ice cream."
+    },
+    {
+      "id": "15",
+      "name": "Red Velvet Ice Cream",
+      "category": "Premium",
+      "flavour": "Red Velvet",
+      "price": 160,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2n0ME_iWAtmfY8ynksYlnnoE_tjuRtixNn2ZYDh7bVg&s=10",
+      "description": "Delicious red velvet cake flavoured ice cream."
+    },
+    {
+      "id": "16",
+      "name": "Caramel Ice Cream",
+      "category": "Classic",
+      "flavour": "Caramel",
+      "price": 120,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7v7FkXoFWM7PXjN-V-7XMLW_I6kQZsMmhCJroD2l1g&s=10",
+      "description": "Sweet and buttery caramel ice cream."
+    },
+    {
+      "id": "17",
+      "name": "Mint Chocolate Ice Cream",
+      "category": "Special",
+      "flavour": "Mint Chocolate",
+      "price": 140,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7rpXjmB3j1edGf9TksdRVcFKP3p51gUtNlXQDqWPrw&s=10",
+      "description": "Refreshing mint ice cream with chocolate chips."
+    },
+    {
+      "id": "18",
+      "name": "Kulfi Ice Cream",
+      "category": "Traditional",
+      "flavour": "Malai",
+      "price": 90,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCYO5nF1E3mvp6fVG7FbZVzL8hG_00bZIAu05QqcHinQ&s=10",
+      "description": "Traditional Indian creamy kulfi."
+    },
+    {
+      "id": "19",
+      "name": "Chocolate Brownie Ice Cream",
+      "category": "Premium",
+      "flavour": "Chocolate Brownie",
+      "price": 170,
+      "rating": 4.9,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGhwmNQUjCjle0n0t6PWzTPZBHHFuZcMajXmaUE8jCQ&s=10",
+      "description": "Chocolate ice cream with brownie chunks."
+    },
+    {
+      "id": "20",
+      "name": "Rose Ice Cream",
+      "category": "Special",
+      "flavour": "Rose",
+      "price": 110,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLzL-tzSsLiUdKXWmtz4j6mQVXOMepP2JgIaywfjOlhg&s=10",
+      "description": "Floral and refreshing rose flavoured ice cream."
+    },
+    {
+      "id": "21",
+      "name": "Almond Ice Cream",
+      "category": "Nutty",
+      "flavour": "Almond",
+      "price": 140,
+      "rating": 4.6,
+      "image": "https://irepo.primecp.com/2016/09/300292/Crunchy-Almond-Ice-Cream-Balls_Large600_ID-1880568.jpg?v=1880568",
+      "description": "Creamy almond ice cream with crunchy nuts."
+    },
+    {
+      "id": "22",
+      "name": "Gulkand Ice Cream",
+      "category": "Traditional",
+      "flavour": "Gulkand",
+      "price": 150,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1B-Eiyfdyvs72OrWXcKJCzu1B6R3QN1XN4z_itumDQ&s=10",
+      "description": "Traditional rose petal preserve flavoured ice cream."
+    },
+    {
+      "id": "23",
+      "name": "Choco Chip Ice Cream",
+      "category": "Special",
+      "flavour": "Chocolate Chips",
+      "price": 130,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhVj0zITimrDmRxd7cmiURKXM4wkQTuI_s3uHhnT5ALA&s=10",
+      "description": "Vanilla ice cream with chocolate chips."
+    },
+    {
+      "id": "24",
+      "name": "Litchi Ice Cream",
+      "category": "Fruit",
+      "flavour": "Litchi",
+      "price": 120,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9qF4e81m5roa6LXbVI0qcfHufDf5XO50pHoTk8d_oxA&s=10",
+      "description": "Sweet and juicy litchi flavoured ice cream."
+    },
+    {
+      "id": "25",
+      "name": "Fig and Honey Ice Cream",
+      "category": "Premium",
+      "flavour": "Fig and Honey",
+      "price": 180,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_rGwU6w65MO9Os812uPf9FGzp-cv6Hv_2Oa7NUoUNfw&s=10",
+      "description": "Premium fig ice cream sweetened with honey."
+    },
+    {
+      "id": "26",
+      "name": "Watermelon Ice Cream",
+      "category": "Fruit",
+      "flavour": "Watermelon",
+      "price": 100,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxMzaLWe9CPsOhx8kTBg2GfyClSXlmjNAkWeM_hM02qg&s=10",
+      "description": "Light and refreshing watermelon ice cream."
+    },
+    {
+      "id": "27",
+      "name": "Jackfruit Ice Cream",
+      "category": "Fruit",
+      "flavour": "Jackfruit",
+      "price": 130,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWOTJ8IPXtX-lDJr_kjVBOCdAhrdM7WAf4UJh4zolDWQ&s=10",
+      "description": "Sweet tropical jackfruit flavoured ice cream."
+    },
+    {
+      "id": "28",
+      "name": "Choco Fudge Ice Cream",
+      "category": "Premium",
+      "flavour": "Chocolate Fudge",
+      "price": 160,
+      "rating": 4.9,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRETOzHLvDEnKW_OA1lKFuv31aU_1Y2yY8SZPXL2XtjuA&s=10",
+      "description": "Rich chocolate ice cream with fudge sauce."
+    },
+    {
+      "id": "29",
+      "name": "Anjeer Ice Cream",
+      "category": "Traditional",
+      "flavour": "Fig",
+      "price": 150,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqSX-_w9im_w4HLQqBgHGa1jUq1eYpdC91rPghenBfTg&s=10",
+      "description": "Creamy fig ice cream with dried fig pieces."
+    },
+    {
+      "id": "30",
+      "name": "Rainbow Ice Cream",
+      "category": "Special",
+      "flavour": "Mixed Fruit",
+      "price": 140,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe3DdzGtshvzewjnr4b59M5h8_AqwxKZDkZtEgnvavhQ&s=10",
+      "description": "Colourful mixed fruit flavoured ice cream."
+    },
+    {
+      "name": "Fresh Banana Delight",
+      "category": "Fruit",
+      "price": 150,
+      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fit,w_730,h_548/k%2FPhoto%2FRecipes%2F2024-10-banana-pudding-delight%2Fbanana-pudding-delight-032",
+      "description": "A creamy and delicious banana-flavoured ice cream made with fresh bananas and rich milk.",
+      "id": "Uxt-TPF9Q7w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
